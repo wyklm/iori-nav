@@ -407,6 +407,7 @@ npx wrangler d1 execute book --local --file=schema.sql
 
 <p align="center">如果你喜欢这个项目，请给它一个 ⭐️！</p>
 
-## ⭐ Star 趋势
+## ⭐ Star 趋势 
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=jy02739244/iori-nav)](https://star-history.dera.page/#jy02739244/iori-nav)
+ 
